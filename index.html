@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudra Creates | Premium Web Design & Development Agency</title>
+    <meta name="description" content="Custom Web Design, Development & Branding Solutions for Modern Businesses. We build websites that grow your business.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(79, 70, 229, 0.08), transparent),
+                        radial-gradient(circle at bottom left, rgba(79, 70, 229, 0.05), transparent);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <!-- Logo Image Implementation - Fully Visible -->
+                    <div class="w-10 h-10 flex items-center justify-center">
+                        <img src="image.png" alt="Mudra Creates Logo" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="text-indigo-600 font-bold text-xl hidden">M</span>
+                    </div>
+                    <span class="text-xl font-extrabold tracking-tight">MUDRA<span class="text-indigo-600">CREATES</span></span>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center space-x-10 text-sm font-medium text-slate-600">
+                    <a href="#services" class="hover:text-indigo-600 transition-colors">Services</a>
+                    <a href="#portfolio" class="hover:text-indigo-600 transition-colors">Demos</a>
+                    <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#contact" class="bg-indigo-600 text-white px-6 py-2.5 rounded-full hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200">Get Free Consultation</a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="menu-btn" class="md:hidden text-slate-900">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-6 space-y-4">
+            <a href="#services" class="block text-lg font-medium">Services</a>
+            <a href="#portfolio" class="block text-lg font-medium">Demos</a>
+            <a href="#about" class="block text-lg font-medium">About</a>
+            <a href="#contact" class="block text-lg font-medium text-indigo-600">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="max-w-4xl animate-fade-in">
+                <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-indigo-600 uppercase bg-indigo-50 rounded-full">
+                    Premium Digital Solutions for India
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] text-slate-900 mb-8">
+                    We Build Websites That <span class="text-indigo-600 italic">Grow</span> Your Business.
+                </h1>
+                <p class="text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl">
+                    Custom Web Design, Development & Branding Solutions. From Cafes to E-commerce Shops, we create high-performance digital experiences.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 bg-indigo-600 text-white font-bold rounded-xl hover:bg-indigo-700 transition-all shadow-xl shadow-indigo-200">
+                        Get Free Consultation
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                    <a href="#portfolio" class="inline-flex items-center justify-center px-8 py-4 bg-white text-slate-900 font-bold border border-slate-200 rounded-xl hover:bg-slate-50 transition-all">
+                        View Demo Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Abstract Decoration -->
+        <div class="absolute top-20 right-[-10%] w-[40%] h-[60%] bg-indigo-50 rounded-full blur-[120px] opacity-50 -z-0"></div>
+    </section>
+
+    <!-- Pricing / Value Highlight Section -->
+    <section class="py-12 bg-indigo-50 border-y border-indigo-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center text-indigo-900 font-semibold">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center text-sm">₹</div>
+                    <span>Competitive Pricing</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="zap" class="w-6 h-6 text-indigo-600"></i>
+                    <span>Fast 7-Day Delivery</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-6 h-6 text-indigo-600"></i>
+                    <span>100% Secure Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Empowering Indian Startups with Modern Technology</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                        Mudra Creates is a creative web design and development studio helping startups and businesses establish a powerful digital presence. We specialize in building fast, mobile-ready websites for local businesses like cafes, retail stores, and service providers.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                            <h4 class="font-bold text-indigo-600 mb-1">Concept First</h4>
+                            <p class="text-sm text-slate-500 leading-snug">We provide ready-to-use demo concepts for common business types.</p>
+                        </div>
+                        <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                            <h4 class="font-bold text-indigo-600 mb-1">Mobile Optimized</h4>
+                            <p class="text-sm text-slate-500 leading-snug">Websites that look and work perfectly on every smartphone.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-video bg-indigo-100 rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="Work Process" class="w-full h-full object-cover opacity-90">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-4xl font-extrabold mb-6">Our Services</h2>
+                <p class="text-lg text-slate-600">Everything you need to launch your brand online at a budget that works for you.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm service-card border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 mb-6">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Cafe & Restaurant Sites</h3>
+                    <p class="text-slate-600">Beautiful menus, location integration, and online reservation flows designed to fill your tables.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm service-card border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 mb-6">
+                        <i data-lucide="store"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Retail & Shop Solutions</h3>
+                    <p class="text-slate-600">Showcase your products professionally and manage orders with simple, effective e-commerce tools.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm service-card border border-slate-100">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 mb-6">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Responsive Development</h3>
+                    <p class="text-slate-600">Your website will look amazing on iPhones, Androids, and tablets — guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Demos) -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Ready-to-Go Concepts</h2>
+                <p class="text-lg text-slate-600">Explore our pre-built demo templates. We can customize these for your brand in days.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Demo 1: Cafe -->
+                <div class="group">
+                    <a href="https://downtown-brew-dash.lovable.app" target="_blank" class="block">
+                        <div class="relative overflow-hidden rounded-3xl bg-slate-100 mb-6 shadow-md">
+                            <img src="coffe.png" alt="Cafe Demo" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-indigo-900/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all">
+                                <span class="bg-white text-indigo-600 px-6 py-2 rounded-full font-bold">View Live Demo</span>
+                            </div>
+                        </div>
+                    </a>
+                    <h3 class="text-2xl font-bold mb-2">The Brew Haven (Cafe Concept)</h3>
+                    <p class="text-slate-600">A clean, warm layout for coffee shops featuring digital menus and Instagram integration.</p>
+                </div>
+                <!-- Demo 2: Shop -->
+                <div class="group">
+                    <a href="https://elegant-sweets-online.lovable.app" target="_blank" class="block">
+                        <div class="relative overflow-hidden rounded-3xl bg-slate-100 mb-6 shadow-md">
+                            <img src="cake.png" alt="Shop Demo" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-indigo-900/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all">
+                                <span class="bg-white text-indigo-600 px-6 py-2 rounded-full font-bold">View Live Demo</span>
+                            </div>
+                        </div>
+                    </a>
+                    <h3 class="text-2xl font-bold mb-2">Sweet Cake Shop </h3>
+                    <p class="text-slate-600">Minimalist cake shop focused on high-quality product photography and fast checkout.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-8">Your Digital Partner</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-600 flex items-center justify-center">
+                                <span class="font-bold">₹</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Transparent Indian Pricing</h4>
+                                <p class="text-slate-400">Quality websites shouldn't break the bank. We offer flexible packages for startups.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-600 flex items-center justify-center">
+                                <i data-lucide="headset" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Ongoing Support</h4>
+                                <p class="text-slate-400">We don't just build and leave. We help you manage and update your site as your business grows.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-3xl border border-slate-700">
+                    <h3 class="text-2xl font-bold mb-6">Simple Onboarding</h3>
+                    <ul class="space-y-4 text-slate-300">
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-emerald-500 w-5 h-5"></i> Pick a demo or custom concept</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-emerald-500 w-5 h-5"></i> Provide your brand details & images</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-emerald-500 w-5 h-5"></i> We build it in 7-10 days</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="text-emerald-500 w-5 h-5"></i> Review, launch, and grow!</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-8">Get Free Consultation</h2>
+            <p class="text-xl text-indigo-100 mb-12 max-w-2xl mx-auto">Skip the forms. Connect with us directly on WhatsApp or Email to discuss your project today.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+                <!-- WhatsApp Button -->
+                <a id="whatsapp-link" href="https://wa.me/91XXXXXXXXXX" target="_blank" class="group bg-emerald-500 hover:bg-emerald-600 text-white px-10 py-5 rounded-2xl flex items-center gap-4 transition-all shadow-xl shadow-indigo-900/20">
+                    <div class="bg-white/20 p-2 rounded-lg group-hover:scale-110 transition-transform">
+                        <i data-lucide="message-square" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-left">
+                        <div class="text-xs uppercase font-bold opacity-80">Message us on</div>
+                        <div class="text-xl font-extrabold">WhatsApp</div>
+                    </div>
+                </a>
+
+                <!-- Email Button -->
+                <a id="email-link" href="hello.mudracreates@gmail.com" class="group bg-white hover:bg-slate-50 text-indigo-600 px-10 py-5 rounded-2xl flex items-center gap-4 transition-all shadow-xl shadow-indigo-900/20">
+                    <div class="bg-indigo-50 p-2 rounded-lg group-hover:scale-110 transition-transform">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </div>
+                    <div class="text-left">
+                        <div class="text-xs uppercase font-bold opacity-80">Email our team</div>
+                        <div class="text-xl font-extrabold">hello.mudracreates@gmail.com</div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="mt-16 flex justify-center gap-6">
+                <a id="instagram-link" href="https://instagram.com/mudracreates" target="_blank" class="text-indigo-100 hover:text-white transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" class="text-indigo-100 hover:text-white transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="text-indigo-100 hover:text-white transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <!-- Footer Logo Image Implementation -->
+                <div class="w-8 h-8 flex items-center justify-center">
+                    <img src="image.png" alt="Mudra Creates Logo" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="text-indigo-600 font-bold text-sm hidden">M</span>
+                </div>
+                <span class="font-bold tracking-tight uppercase">MUDRA<span class="text-indigo-600">CREATES</span></span>
+            </div>
+            <div class="text-slate-400 text-sm">
+                &copy; 2024 Mudra Creates. Built for the modern Indian brand.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- LINKS & CONFIGURATION ---
+        // Change these variables to your actual links
+        const CONFIG = {
+            whatsappNumber: "91XXXXXXXXXX", // e.g., 919876543210
+            emailAddress: "hello@mudracreates.com",
+            instagramUrl: "https://instagram.com/mudracreates",
+            cafeDemoUrl: "https://your-cafe-demo-link.com",
+            shopDemoUrl: "https://your-shop-demo-link.com"
+        };
+
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Update Links Dynamically (Optional helper)
+        document.getElementById('whatsapp-link').href = `https://wa.me/${CONFIG.whatsappNumber}`;
+        document.getElementById('email-link').href = `mailto:${CONFIG.emailAddress}`;
+        document.getElementById('instagram-link').href = CONFIG.instagramUrl;
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll for Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('href') !== "#") {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        mobileMenu.classList.add('hidden');
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
